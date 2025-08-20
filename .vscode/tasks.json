@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Compilar e Executar C (GCC)",
+			"type": "shell",
+			"command": "gcc",
+			"args": [
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}/${fileBasenameNoExtension}.exe"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": ["$gcc"],
+			"detail": "Compila e executa um arquivo C usando GCC",
+			"dependsOn": ["Executar C"]
+		},
+		{
+			"label": "Executar C",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe && echo. && echo Execução finalizada. Pressione qualquer tecla para sair... && pause"
+			],
+					"presentation": {
+						"echo": true,
+						"reveal": "always",
+						"focus": true,
+						"panel": "new"
+					},
+					"options": {
+						"shell": {
+							"executable": "cmd.exe"
+						}
+					}
+		}
+	]
+}

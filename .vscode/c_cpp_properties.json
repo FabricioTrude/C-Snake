@@ -1,0 +1,19 @@
+{
+	"configurations": [
+		{
+			"name": "Win32",
+			"includePath": [
+				"${workspaceFolder}/**",
+				"D:/Programing/C/Headers/",
+				"D:/C_Libraries/MSYS2/mingw64/include/",
+				"D:/C_Libraries/MSYS2/mingw64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/"
+			],
+			"defines": [],
+			"compilerPath": "D:/C_Libraries/MSYS2/mingw64/bin/gcc.exe",
+			"cStandard": "c17",
+			"cppStandard": "c++17",
+			"intelliSenseMode": "windows-gcc-x64"
+		}
+	],
+	"version": 4
+}

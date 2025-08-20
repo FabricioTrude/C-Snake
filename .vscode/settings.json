@@ -1,0 +1,30 @@
+{
+    // --- COMPILADOR ---
+    "C_Cpp_Runner.cCompilerPath": "gcc",
+    "C_Cpp_Runner.cppCompilerPath": "g++",
+    "C_Cpp_Runner.debuggerPath": "gdb",
+    "C_Cpp_Runner.cStandard": "c17",
+    "C_Cpp_Runner.cppStandard": "c++17",
+    "C_Cpp_Runner.useMsvc": false,
+
+    // Rodar no CMD externo estilo Dev-C++
+    "C_Cpp_Runner.terminalMode": "external",
+    "C_Cpp_Runner.runInTerminal": true,
+    "C_Cpp_Runner.runArgs": [
+        "&&", "echo", "\nExecução finalizada. Pressione qualquer tecla para sair...", "&&", "pause"
+    ],
+
+    // --- CODE RUNNER (forçar cmd externo) ---
+    "code-runner.runInTerminal": false,
+    "code-runner.runInExternalTerminal": true,
+    "code-runner.executorMap": {
+        "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt.exe && start cmd /k \"$fileNameWithoutExt.exe & echo. & echo Execução finalizada. Pressione qualquer tecla para sair... & pause\""
+    },
+
+    // Avisos extras do GCC
+    "C_Cpp_Runner.warnings": [
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic"
+    ]
+}
